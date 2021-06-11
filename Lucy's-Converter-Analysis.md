@@ -18,15 +18,15 @@
 
 
 Conversions that this converter doesn’t cover : 
-	OAS2 -> Postman Collection
-	OAS3 -> Postman Collection
-	RAML -> Postman Collection
-	Postman Collection -> OAS3
-	OAS3 -> RAML
-	OAS3 -> GraphQL
-	OAS3 -> HAR
-	WSDL -> OAS3
-	HAR -> OAS3
+	OAS2 -> Postman Collection, 
+	OAS3 -> Postman Collection, 
+	RAML -> Postman Collection, 
+	Postman Collection -> OAS3, 
+	OAS3 -> RAML, 
+	OAS3 -> GraphQL, 
+	OAS3 -> HAR, 
+	WSDL -> OAS3, 
+	HAR -> OAS3, 
         OData -> OAS3
 
 
